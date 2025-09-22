@@ -6,4 +6,4 @@ Each experiment is different and so the data treatment, while having some simila
 
 ### Datasets
 
-Most of the datasets I've obtained from Kaggle. At the beginning of each notebook there will be a link (if available) to the source of the dataset, or an explanation about where it came from.
+Most of the datasets I've obtained from Kaggle. At the beginning of each notebook there will be a link to the source of the dataset, or an explanation about where it came from.
